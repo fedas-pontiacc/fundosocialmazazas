@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fundo · Eventos</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Fonte moderna (Inter) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz@14..32&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Fundo & Eventos</h1>
+            <!-- Abas de navegação -->
+            <div class="tabs">
+                <button class="tab-button active" data-tab="fundo">Resumo do Fundo</button>
+                <button class="tab-button" data-tab="eventos">Eventos</button>
+            </div>
+        </header>
+        <main>
+            <!-- Seção do Fundo -->
+            <section id="fundo" class="tab-content active">
+                <div class="total-card" id="total">Carregando...</div>
+                <div class="grid" id="membrosGrid"></div>
+            </section>
+            <!-- Seção de Eventos -->
+            <section id="eventos" class="tab-content">
+                <div class="eventos-grid" id="eventosGrid"></div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
